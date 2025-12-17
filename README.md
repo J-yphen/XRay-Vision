@@ -1,8 +1,8 @@
 # XRay-Vision
 ## Key Features
 * **Multi-Architecture Benchmarking:** A rigorous comparison across three paradigms:
-    * **Classical ML:** Texture analysis (GLCM, Wavelet) combined with SVM/Random Forest.
-    * **Transfer Learning:** Fine-tuning state-of-the-art CNNs (ResNet50, DenseNet).
+    * **Classical ML:** Texture analysis (GLCM, Wavelet) combined with Logistic Regression.
+    * **Transfer Learning:** Fine-tuning state-of-the-art CNNs (DenseNet).
     * **Vision Transformers (ViT):** Leveraging self-attention for global context.
 * **Feature Space Visualization:** Utilized **PCA** and **t-SNE** to project high-dimensional feature embeddings, visualizing class separability and cluster formation.
 * **Explainable AI (XAI):** Integrated **Grad-CAM** to generate heatmaps for model transparency.
@@ -13,7 +13,7 @@
 We extracted handcrafted features to capture texture and frequency patterns:
 * **GLCM (Gray-Level Co-occurrence Matrix):** To capture textural relationships between pixels.
 * **Wavelet Transform:** To analyze frequency components at different scales.
-* **Classifiers:** These features were fed into SVMs and Random Forests for baseline classification.
+* **Classifiers:** These features were fed into Logistic Regression for baseline classification.
 
 ### 2. Deep Learning & Transfer Learning
 * **Transfer Learning:** leveraged pre-trained weights from ImageNet (ResNet50) to overcome data scarcity.
