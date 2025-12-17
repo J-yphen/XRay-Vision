@@ -16,7 +16,7 @@ We extracted handcrafted features to capture texture and frequency patterns:
 * **Classifiers:** These features were fed into SVMs and Random Forests for baseline classification.
 
 ### 2. Deep Learning & Transfer Learning
-* **Transfer Learning:** leveraged pre-trained weights from ImageNet (ResNet50, VGG16) to overcome data scarcity.
+* **Transfer Learning:** leveraged pre-trained weights from ImageNet (ResNet50) to overcome data scarcity.
 * **Vision Transformers (ViT):** Treated images as sequences of patches to model long-range dependencies.
 
 ### 3. Dimensionality Reduction
